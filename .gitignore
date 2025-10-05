@@ -1,0 +1,23 @@
+# Ignore Python cache and venv folder
+__pycache__/
+data/
+
+# Ignore real environment variables file
+.env
+
+# Ignore full dataset
+Taxi_Trips_-_2019.csv
+
+# Ignore all CSV and parquet files except Taxi_Trips_sample.csv
+*.csv
+!Taxi_Trips_sample.csv
+*.parquet
+
+# Allow scripts (assuming they're in root or scripts folder, so no ignore rules here)
+
+# Allow .env.example explicitly (unignore)
+!.env.example
+
+# Allow logs and backups folders (unignore)
+!logs/
+!backups/

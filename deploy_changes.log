@@ -1,0 +1,8 @@
+2025-10-04 22:53:57,071 [INFO] Applying schema change '001_add_trip_miles_index'
+2025-10-04 22:53:57,072 [ERROR] Failed to apply '001_add_trip_miles_index': (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS idx_trip_miles ON taxi_trips(trip_miles)' at line 1")
+2025-10-04 22:55:31,510 [INFO] Applying schema change '001_add_trip_miles_index'
+2025-10-04 22:55:31,511 [ERROR] Failed to apply '001_add_trip_miles_index': (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IF NOT EXISTS idx_trip_miles ON taxi_trips(trip_miles)' at line 1")
+2025-10-04 22:56:29,376 [INFO] Applying schema change '001_add_trip_miles_index'
+2025-10-04 22:56:29,472 [INFO] Successfully applied '001_add_trip_miles_index'
+2025-10-04 22:56:29,473 [INFO] Applying schema change '002_create_summary_table'
+2025-10-04 22:56:29,536 [INFO] Successfully applied '002_create_summary_table'
